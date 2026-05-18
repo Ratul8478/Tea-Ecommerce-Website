@@ -1,0 +1,10 @@
+{
+  "name": "tea-ecommerce-wrapper",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "cd tea-ecommerce && npm run dev",
+    "build": "cd tea-ecommerce && npm run build",
+    "start": "cd tea-ecommerce && npm run start"
+  }
+}
